@@ -1,0 +1,42 @@
+# ---------- Build artifacts ----------
+*.o
+*.a
+*.so
+*.out
+*.exe
+*.dll
+*.dylib
+
+# Compiled binaries (if you name them like this)
+app
+main
+
+# ---------- Build directories ----------
+build/
+dist/
+bin/
+obj/
+
+# ---------- Debug / profiling ----------
+*.log
+*.trace
+*.gcda
+*.gcno
+*.prof
+*.gmon
+
+# ---------- Editor / IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.tmp
+
+# ---------- OS junk ----------
+.DS_Store
+Thumbs.db
+
+# ---------- Tooling ----------
+compile_commands.json
+.cache/
